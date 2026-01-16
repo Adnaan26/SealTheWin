@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/DialgueScenes/CheckpointRaceDialogue.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/DialgueScenes/BeginnerRaceDialogue.unity
+    guid: 87215f650b4fca74c83eace3eb07988d
+  - enabled: 1
+    path: Assets/Scenes/DialgueScenes/AdvancedRaceDialogue.unity
+    guid: a36eca1cf8f6b854ba2e26138316dd34
+  - enabled: 1
+    path: Assets/Scenes/RaceScenes/CheckpointRace.unity
+    guid: b987cb6908e6acb4daf40c7724c85be6
+  - enabled: 1
+    path: Assets/Scenes/RaceScenes/BeginnerRace.unity
+    guid: 0d0fc50ca5aa7814f8a4c569627f5a87
+  - enabled: 1
+    path: Assets/Scenes/RaceScenes/AdvancedRace.unity
+    guid: b58867ff9a40042408fbdc7737115c5f
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 6972c793be01eec4e8fadac9182b1c2f
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0

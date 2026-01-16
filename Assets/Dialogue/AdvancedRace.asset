@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa6d1d1e3a46fb54d8a188e9ed25a6ef, type: 3}
+  m_Name: AdvancedRace
+  m_EditorClassIdentifier: 
+  dialogueLines:
+  - Aso: {fileID: 11400000, guid: 6c234a447620f4c4e99bf565d81e22ce, type: 2}
+    dialogue: Yooo, its been a while i got something new for ya!!
+  - Aso: {fileID: 11400000, guid: b2d1eaab77549bf4698698154a13bf25, type: 2}
+    dialogue: Ooooooh interesting im listening..
+  - Aso: {fileID: 11400000, guid: 6c234a447620f4c4e99bf565d81e22ce, type: 2}
+    dialogue: I got a whole new style for you after that last rac!
+  - Aso: {fileID: 11400000, guid: 6c234a447620f4c4e99bf565d81e22ce, type: 2}
+    dialogue: The racers in this category are some of the best weve seen yett!! It
+      aint gonna be easy.
+  - Aso: {fileID: 11400000, guid: b2d1eaab77549bf4698698154a13bf25, type: 2}
+    dialogue: I cant wait for the challange im ready!!
+  - Aso: {fileID: 11400000, guid: 6c234a447620f4c4e99bf565d81e22ce, type: 2}
+    dialogue: This course is not just about being the fastest its about strategizing
+      your moves.
+  - Aso: {fileID: 11400000, guid: 6c234a447620f4c4e99bf565d81e22ce, type: 2}
+    dialogue: Finding the racing line, ensuring you take the right path. Its got
+      it all Good Luck!!
+  - Aso: {fileID: 11400000, guid: b2d1eaab77549bf4698698154a13bf25, type: 2}
+    dialogue: Damn sounds interesting and a lot of fun. Hopefully i can keep up with
+      these competitors.
+  - Aso: {fileID: 11400000, guid: b2d1eaab77549bf4698698154a13bf25, type: 2}
+    dialogue: Well get me sliding alreadyyyy!!

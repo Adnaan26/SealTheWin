@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa6d1d1e3a46fb54d8a188e9ed25a6ef, type: 3}
+  m_Name: BeginnerRace
+  m_EditorClassIdentifier: 
+  dialogueLines:
+  - Aso: {fileID: 11400000, guid: b2d1eaab77549bf4698698154a13bf25, type: 2}
+    dialogue: After that last race ive been dying for a new one, anything available??
+  - Aso: {fileID: 11400000, guid: 6c234a447620f4c4e99bf565d81e22ce, type: 2}
+    dialogue: Back for more i see nicee! so i have a new series for you, a beginner
+      series wanna try it out??
+  - Aso: {fileID: 11400000, guid: b2d1eaab77549bf4698698154a13bf25, type: 2}
+    dialogue: Hell yea i would love too, i needa get my grove back to be a good competitor!!!
+  - Aso: {fileID: 11400000, guid: 6c234a447620f4c4e99bf565d81e22ce, type: 2}
+    dialogue: Perfect i have a whole new setup for you to try and slide around in,
+      also some new rookies for you to try and beat to show your worth!!
+  - Aso: {fileID: 11400000, guid: b2d1eaab77549bf4698698154a13bf25, type: 2}
+    dialogue: Absolutely let me at them i cant wait to wash the smile of their faces!!

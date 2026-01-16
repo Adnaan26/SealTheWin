@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa6d1d1e3a46fb54d8a188e9ed25a6ef, type: 3}
+  m_Name: StartText
+  m_EditorClassIdentifier: 
+  dialogueLines:
+  - Aso: {fileID: 11400000, guid: 6c234a447620f4c4e99bf565d81e22ce, type: 2}
+    dialogue: Hey, looking for a race tonight?
+  - Aso: {fileID: 11400000, guid: b2d1eaab77549bf4698698154a13bf25, type: 2}
+    dialogue: Omg finally ive been trying to find a race for so long...
+  - Aso: {fileID: 11400000, guid: 6c234a447620f4c4e99bf565d81e22ce, type: 2}
+    dialogue: Alright perfect, but you have to remember this race is a timed race,
+      checkpoint to checkpoint.
+  - Aso: {fileID: 11400000, guid: 6c234a447620f4c4e99bf565d81e22ce, type: 2}
+    dialogue: You gotta lock in for this one.
+  - Aso: {fileID: 11400000, guid: 6c234a447620f4c4e99bf565d81e22ce, type: 2}
+    dialogue: You got 6 minutes, be ready!!!
+  - Aso: {fileID: 11400000, guid: b2d1eaab77549bf4698698154a13bf25, type: 2}
+    dialogue: Perfect ill be right there!!
